@@ -1,0 +1,3 @@
+{
+  "mcpServers": {"codex-pulse": {"command": "/usr/bin/python3", "args": ["-I", "-B", "./pulse.py", "mcp"], "cwd": "."}}
+}

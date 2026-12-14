@@ -1,0 +1,12 @@
+{
+  "name": "codex-pulse",
+  "version": "0.1.0",
+  "description": "跟随 Mac 上 Codex 窗口的本地执行状态条。",
+  "interface": {
+    "displayName": "Codex Pulse",
+    "shortDescription": "显示轮次、工具调用、输出速度、Token、缓存命中和上下文占用",
+    "category": "Productivity",
+    "defaultPrompt": "显示 Codex 执行状态条"
+  },
+  "mcpServers": "./.mcp.json"
+}
