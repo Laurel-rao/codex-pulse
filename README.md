@@ -1,6 +1,6 @@
 # Codex Pulse
 
-[English](README.en.md) · [下载版本](https://github.com/Laurel-rao/codex-pulse/releases) · [MIT](LICENSE)
+[English](README.en.md) · [下载 v0.1.0 源码包](https://codeload.github.com/Laurel-rao/codex-pulse/zip/refs/tags/v0.1.0) · [MIT](LICENSE)
 
 在 macOS 的 Codex 桌面窗口底部查看当前会话的执行情况。状态条高 16 点，默认点击穿透，切换到其他应用时自动隐藏。
 
@@ -18,7 +18,7 @@
 git clone --branch v0.1.0 --depth 1 https://github.com/Laurel-rao/codex-pulse.git && cd codex-pulse && bash install.sh
 ```
 
-也可以在 Releases 下载源码压缩包，解压后在项目目录执行 `bash install.sh`。脚本在本机编译并临时签名，安装到 `~/Applications/Codex Pulse.app` 后启动，无需 sudo。以后从访达打开该应用即可。
+也可以从本页顶部下载源码压缩包，解压后在项目目录执行 `bash install.sh`。脚本在本机编译并临时签名，安装到 `~/Applications/Codex Pulse.app` 后启动，无需 sudo。以后从访达打开该应用即可。
 
 ## 使用
 

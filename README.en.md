@@ -1,6 +1,6 @@
 # Codex Pulse
 
-[中文](README.md) · [Releases](https://github.com/Laurel-rao/codex-pulse/releases) · [MIT](LICENSE)
+[中文](README.md) · [Download v0.1.0 ZIP](https://codeload.github.com/Laurel-rao/codex-pulse/zip/refs/tags/v0.1.0) · [MIT](LICENSE)
 
 A 16-point, click-through status bar for Codex Desktop on macOS. It shows turns, tool calls, estimated output speed, session tokens, cache hit rate and context usage. The interface is in Chinese.
 
@@ -18,7 +18,7 @@ Requires Codex Desktop on macOS and Xcode Command Line Tools with Git, Clang and
 git clone --branch v0.1.0 --depth 1 https://github.com/Laurel-rao/codex-pulse.git && cd codex-pulse && bash install.sh
 ```
 
-Alternatively, download and extract a release and run `bash install.sh` from the extracted directory. The script builds locally, applies an ad hoc signature and launches `~/Applications/Codex Pulse.app`. Open the app from Finder on subsequent runs.
+Alternatively, download the ZIP above and run `bash install.sh` from the extracted directory. The script builds locally, applies an ad hoc signature and launches `~/Applications/Codex Pulse.app`. Open the app from Finder on subsequent runs.
 
 ## Use
 
